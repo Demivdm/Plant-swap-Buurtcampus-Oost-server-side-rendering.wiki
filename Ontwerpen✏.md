@@ -6,3 +6,4 @@ Vervolgens heb ik me voorgenomen 3 schetsen van een overzichtspagina met een fil
 
 ![eerste schetsen](https://user-images.githubusercontent.com/112861166/223481038-310539c3-3a41-401c-bcb2-bfc239f33e01.jpg)
 ![wireflow](https://user-images.githubusercontent.com/112861166/223481050-4a2ba366-eb17-4132-b3e9-b89eb45bf78b.jpg)
+![miro inspiratie](https://user-images.githubusercontent.com/112861166/223481835-3347aa66-2c13-42d5-a2bf-b1b76fbbfdb6.png)
