@@ -8,4 +8,4 @@ Welkom bij mijn wiki! Neem eens een kijkje 👀
 
 * [Integreren📥](https://github.com/Demivdm/Plant-swap-Buurtcampus-Oost/wiki/Integreren%F0%9F%93%A5)
 
-* 
+* [Testen🧩](https://github.com/Demivdm/Plant-swap-Buurtcampus-Oost/wiki/Testen%F0%9F%A7%A9)
